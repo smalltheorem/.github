@@ -1,4 +1,4 @@
-![Small Theorem (SMTH)](./smth.png)
+![Small Theorem (SMTH). Small teams. Giant systems.](./smth-banner.png)
 
 ## Small teams. Giant systems.
 
