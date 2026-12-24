@@ -2,15 +2,15 @@
 
 ## Small teams. Giant systems.
 
-Small Theorem (SMTH) is an applied research and open source company. We are working toward a day when a handful of people can build, run and own software that takes a giant company today.
+Small Theorem (SMTH) builds for AI agents and the people who use them. We find out where agents fail, then build what helps. We are working toward a day when a handful of people can build, run and own software that takes a giant company today.
 
 Our first product is **SMTH Factory**. It runs coding agents through your steps and stops for your approval. It is an early prototype and isn't public yet.
 
-Our first big test: we switch off a real business app in public, and SMTH Factory has to bring it back without seeing the original source, with its data and its unfinished work. We'll publish what happens, even if it fails.
+Our first big test: we cut the connection to GitHub, and a team of coding agents and one person have to keep building, reviewing and merging. When the connection comes back, every change that person approved has to reach GitHub, once. We'll publish what happens, even if it fails.
 
 ## What survives a rewrite?
 
-To bring a system back, you have to know what must not change. That is harder than it sounds.
+When agents change a system, no work may get lost or arrive twice. That is harder than it sounds.
 
 Imagine a coding agent rewrites your checkout webhook. You send the same purchase event twice and get one order. The test passes.
 
