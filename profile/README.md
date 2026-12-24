@@ -1,8 +1,16 @@
 ![Small Theorem (SMTH)](./smth.png)
 
+## Small teams. Giant systems.
+
+Small Theorem (SMTH) is an applied research and open source company. We are working toward a day when a handful of people can build, run and own software that takes a giant company today.
+
+Our first product is **SMTH Factory**. It runs coding agents through your steps and stops for your approval. It is an early prototype and isn't public yet.
+
+Our first big test: we switch off a real business app in public, and SMTH Factory has to bring it back without seeing the original source, with its data and its unfinished work. We'll publish what happens, even if it fails.
+
 ## What survives a rewrite?
 
-We build tools for the people who decide whether a code change is ready to ship. Our goal is to turn the bugs they catch in review into checks the next engineer can run.
+To bring a system back, you have to know what must not change. That is harder than it sounds.
 
 Imagine a coding agent rewrites your checkout webhook. You send the same purchase event twice and get one order. The test passes.
 
@@ -43,4 +51,4 @@ The customer ID gives you `['A']`. The purchase ID gives you `['A', 'B']`.
 
 </details>
 
-Keep those three events, the expected orders, and the reason for the test in your repository. The check still works if you switch models or stop using our tools.
+Keep those three events, the expected orders, and the reason for the test in your repository. The check still works whichever model or tool you use next.
